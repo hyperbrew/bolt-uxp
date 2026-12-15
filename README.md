@@ -743,6 +743,7 @@ https://www.npmjs.com/package/@spectrum-web-components/bundle
 
 - Photoshop UXP: [https://developer.adobe.com/photoshop/uxp/2022/](https://developer.adobe.com/photoshop/uxp/2022/)
 - InDesign UXP: [https://developer.adobe.com/indesign/uxp/](https://developer.adobe.com/indesign/uxp/)
+  - InDesign types come from the community package [indesign-uxp-types](https://github.com/vamitul/indesign-uxp-types). Version 2.x covers InDesign 2027; if you target InDesign 2026, install `indesign-uxp-types@^1` instead.
 - Premiere Pro UXP: [https://developer.adobe.com/premiere-pro/uxp](https://developer.adobe.com/premiere-pro/uxp)
 
 **Forums**

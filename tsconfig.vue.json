@@ -12,7 +12,7 @@
     "checkJs": true,
     "isolatedModules": true,
     "jsx": "preserve",
-    "types": ["@adobe/cc-ext-uxp-types", "@types/photoshop", "@types/node"]
+    "types": ["@adobe/cc-ext-uxp-types", "@types/photoshop", "@types/node", "indesign-uxp-types"]
   },
   "include": ["./src"]
 }
