@@ -38,10 +38,15 @@ declare global {
 export const App = () => {
   const webviewUI = import.meta.env.VITE_BOLT_WEBVIEW_UI === "true";
   // BOLT_WEBVIEW_START
-  let webviewAPI: WebviewAPI;
+  let webviewAPIs: WebviewAPI[];
+  let mainWebviewAPI: WebviewAPI;
   if (webviewUI) {
     useEffect(() => {
-      webviewInitHost({ multi: true }).then((res) => (webviewAPI = res));
+      webviewInitHost({ multi: true }).then(async (res) => {
+        webviewAPIs = res;
+        [mainWebviewAPI] = webviewAPIs; // for single webviews
+        // [mainWebviewAPI, settingsWebviewAPI] = webviewAPIs; // for multi webviews
+      });
     }, []);
   }
   // BOLT_WEBVIEW_END

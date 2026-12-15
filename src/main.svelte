@@ -27,8 +27,7 @@
   if (webviewUI) {
     onMount(async () => {
       webviewAPIs = await webviewInitHost({ multi: true });
-      [mainWebviewAPI] = webviewAPIs;
-      window.mainWebviewAPI = mainWebviewAPI;
+      [mainWebviewAPI] = webviewAPIs; // for single webviews
       // [mainWebviewAPI, settingsWebviewAPI] = webviewAPIs; // for multi webviews
     });
   }
