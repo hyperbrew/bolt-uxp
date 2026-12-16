@@ -16,7 +16,8 @@
       "@adobe/cc-ext-uxp-types",
       "@types/photoshop",
       "@types/node",
-      "@adobe/premierepro"
+      "@adobe/premierepro",
+      "indesign-uxp-types"
     ]
   },
   "include": ["./src", "./webview-ui/src/webview.ts", "./uxp.config.ts"]

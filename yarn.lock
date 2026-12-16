@@ -1887,6 +1887,11 @@ immutable@^4.0.0:
   resolved "https://registry.yarnpkg.com/immutable/-/immutable-4.3.4.tgz#2e07b33837b4bb7662f288c244d1ced1ef65a78f"
   integrity sha512-fsXeu4J4i6WNWSikpI88v/PcVflZz+6kMhUfIwc5SY+poQRPnaf5V7qds6SUyUN3cVxEzuCab7QIoLOQ+DQ1wA==
 
+indesign-uxp-types@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/indesign-uxp-types/-/indesign-uxp-types-2.0.0.tgz#94190c5e75af011f9b3934cf42b15fceddb4dddf"
+  integrity sha512-Yr7N/lmCPRDMz2dezxdDJtHNEFj4z1rAhlIk0mM6Q3onegkYet2LH+RcEYkiYF7ZSxNnm76rtBugmndgMo1HjA==
+
 inflight@^1.0.4:
   version "1.0.6"
   resolved "https://registry.yarnpkg.com/inflight/-/inflight-1.0.6.tgz#49bd6331d7d02d0c09bc910a1075ba8165b56df9"

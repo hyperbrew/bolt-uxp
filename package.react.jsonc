@@ -38,6 +38,7 @@
     "@adobe/premierepro": "26.5.0",
     "@types/node": "^20.8.7",
     "@types/photoshop": "^25.0.2",
+    "indesign-uxp-types": "^2.0.0",
     "@types/ws": "^8.5.8",
     "cross-env": "^7.0.3",
     "sass": "^1.69.5",
